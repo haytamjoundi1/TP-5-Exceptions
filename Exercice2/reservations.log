@@ -1,0 +1,3 @@
+2026-12-15 23:07:37,732 - INFO - Réservation confirmée pour Alice (2 places).
+2026-12-15 23:07:37,732 - INFO - Réservation confirmée pour Bob (3 places).
+2026-12-15 23:07:37,732 - ERROR - Échec de réservation : Capacité dépassée.
